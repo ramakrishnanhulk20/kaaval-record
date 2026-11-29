@@ -36,23 +36,23 @@
       "dayKey": "2026-11-29",
       "peakEquity": 10001.28094782386,
       "halted": true,
-      "lastDecisionTs": 1795959520341,
+      "lastDecisionTs": 1795960488730,
       "lastSummary": "retired by the operator: this brain is no longer asked, and its record stands as it closed",
       "lastMarks": {
-        "SPOT:RSPYUSDT": 732.25,
-        "USDT-FUTURES:SPYUSDT": 732.935,
-        "SPOT:RNVDAUSDT": 151.29500000000002,
-        "USDT-FUTURES:NVDAUSDT": 151.495,
+        "SPOT:RSPYUSDT": 732.145,
+        "USDT-FUTURES:SPYUSDT": 733.245,
+        "SPOT:RNVDAUSDT": 151.60500000000002,
+        "USDT-FUTURES:NVDAUSDT": 151.89499999999998,
         "SPOT:RVOOUSDT": 708.275,
         "USDT-FUTURES:VOOUSDT": 709.005,
         "SPOT:RAAPLUSDT": 359.43499999999995,
         "USDT-FUTURES:AAPLUSDT": 359.725,
-        "SPOT:RMUUSDT": 662.44,
-        "USDT-FUTURES:MUUSDT": 663.615,
-        "SPOT:RQQQUSDT": 653.145,
-        "USDT-FUTURES:QQQUSDT": 654.035,
-        "USDT-FUTURES:BTCUSDT": 59632.850000000006,
-        "USDT-FUTURES:ETHUSDT": 1653.745,
+        "SPOT:RMUUSDT": 662.26,
+        "USDT-FUTURES:MUUSDT": 664.035,
+        "SPOT:RQQQUSDT": 654.5350000000001,
+        "USDT-FUTURES:QQQUSDT": 655.715,
+        "USDT-FUTURES:BTCUSDT": 59651.649999999994,
+        "USDT-FUTURES:ETHUSDT": 1654.005,
         "SPOT:RMETAUSDT": 645,
         "USDT-FUTURES:METAUSDT": 646.3050000000001,
         "SPOT:RTSLAUSDT": 395.71500000000003,
@@ -94,7 +94,7 @@
         "SPOT:RTEMUSDT": 83.505,
         "USDT-FUTURES:TEMUSDT": 83.53999999999999,
         "SPOT:RMARAUSDT": 5.635,
-        "USDT-FUTURES:MARAUSDT": 5.6075,
+        "USDT-FUTURES:MARAUSDT": 5.6205,
         "SPOT:RAPLDUSDT": 25.71,
         "USDT-FUTURES:APLDUSDT": 25.705,
         "SPOT:RFUTUUSDT": 109.355,
@@ -153,14 +153,14 @@
         "SPOT:RWMTUSDT": 127.53999999999999,
         "SPOT:RTXNUSDT": 294.71000000000004,
         "SPOT:RCOSTUSDT": 1094.135,
-        "SPOT:RANTUSDT": 92.26,
-        "USDT-FUTURES:ANTUSDT": 92.265
+        "SPOT:RANTUSDT": 92.1,
+        "USDT-FUTURES:ANTUSDT": 92.255
       }
     },
     "rules": {
       "account": {
         "id": "rules",
-        "balanceUsdt": 8701.844529193164,
+        "balanceUsdt": 9064.593505237532,
         "positions": [
           [
             "USDT-FUTURES:MARAUSDT",
@@ -172,21 +172,10 @@
               "avgEntry": 5.58412541257153,
               "openedTs": 1793772272469
             }
-          ],
-          [
-            "SPOT:RANTUSDT",
-            {
-              "category": "SPOT",
-              "symbol": "RANTUSDT",
-              "side": "long",
-              "qty": 3.9467000000000003,
-              "avgEntry": 91.82589,
-              "openedTs": 1795958538604
-            }
           ]
         ],
-        "realisedPnl": -935.7462307438186,
-        "feesPaid": 391.2365461312421
+        "realisedPnl": -935.4064947624511,
+        "feesPaid": 391.5996582193746
       },
       "stops": [
         {
@@ -197,38 +186,29 @@
           "qty": 0.07999999999997698,
           "positionSide": "short",
           "createdTs": 1795957526900
-        },
-        {
-          "category": "SPOT",
-          "symbol": "RANTUSDT",
-          "side": "sell",
-          "triggerPrice": 89.07111330000001,
-          "qty": 3.9467000000000003,
-          "positionSide": "long",
-          "createdTs": 1795958537490
         }
       ],
       "startOfDayEquity": 9070.63865389265,
       "dayKey": "2026-11-29",
       "peakEquity": 10000,
       "halted": false,
-      "lastDecisionTs": 1795959520341,
-      "lastSummary": "0 rTokens under their perpetual by more than 40 basis points, 0 hedges, 3 closes. The NYSE is shut for another 24.86 hours.",
+      "lastDecisionTs": 1795960488730,
+      "lastSummary": "0 rTokens under their perpetual by more than 40 basis points, 0 hedges, 2 closes. The NYSE is shut for another 24.59 hours.",
       "lastMarks": {
-        "SPOT:RSPYUSDT": 732.25,
-        "USDT-FUTURES:SPYUSDT": 732.935,
-        "SPOT:RNVDAUSDT": 151.29500000000002,
-        "USDT-FUTURES:NVDAUSDT": 151.495,
+        "SPOT:RSPYUSDT": 732.145,
+        "USDT-FUTURES:SPYUSDT": 733.245,
+        "SPOT:RNVDAUSDT": 151.60500000000002,
+        "USDT-FUTURES:NVDAUSDT": 151.89499999999998,
         "SPOT:RVOOUSDT": 708.275,
         "USDT-FUTURES:VOOUSDT": 709.005,
         "SPOT:RAAPLUSDT": 359.43499999999995,
         "USDT-FUTURES:AAPLUSDT": 359.725,
-        "SPOT:RMUUSDT": 662.44,
-        "USDT-FUTURES:MUUSDT": 663.615,
-        "SPOT:RQQQUSDT": 653.145,
-        "USDT-FUTURES:QQQUSDT": 654.035,
-        "USDT-FUTURES:BTCUSDT": 59632.850000000006,
-        "USDT-FUTURES:ETHUSDT": 1653.745,
+        "SPOT:RMUUSDT": 662.26,
+        "USDT-FUTURES:MUUSDT": 664.035,
+        "SPOT:RQQQUSDT": 654.5350000000001,
+        "USDT-FUTURES:QQQUSDT": 655.715,
+        "USDT-FUTURES:BTCUSDT": 59651.649999999994,
+        "USDT-FUTURES:ETHUSDT": 1654.005,
         "SPOT:RMETAUSDT": 645,
         "USDT-FUTURES:METAUSDT": 646.3050000000001,
         "SPOT:RTSLAUSDT": 395.71500000000003,
@@ -270,7 +250,7 @@
         "SPOT:RTEMUSDT": 83.505,
         "USDT-FUTURES:TEMUSDT": 83.53999999999999,
         "SPOT:RMARAUSDT": 5.635,
-        "USDT-FUTURES:MARAUSDT": 5.6075,
+        "USDT-FUTURES:MARAUSDT": 5.6205,
         "SPOT:RAPLDUSDT": 25.71,
         "USDT-FUTURES:APLDUSDT": 25.705,
         "SPOT:RFUTUUSDT": 109.355,
@@ -329,8 +309,8 @@
         "SPOT:RWMTUSDT": 127.53999999999999,
         "SPOT:RTXNUSDT": 294.71000000000004,
         "SPOT:RCOSTUSDT": 1094.135,
-        "SPOT:RANTUSDT": 92.26,
-        "USDT-FUTURES:ANTUSDT": 92.265
+        "SPOT:RANTUSDT": 92.1,
+        "USDT-FUTURES:ANTUSDT": 92.255
       }
     },
     "qwen": {
@@ -508,23 +488,23 @@
       "dayKey": "2026-11-29",
       "peakEquity": 10020.167628204545,
       "halted": false,
-      "lastDecisionTs": 1795959520341,
-      "lastSummary": "Adding MUUSDT short hedge for RMUUSDT which is over 5% equity unhedged with divergence above 0.5% and NYSE closed >24h; holding existing positions through the weekend.",
+      "lastDecisionTs": 1795960488730,
+      "lastSummary": "Holding existing positions over the weekend. NVDA CEO testimony on Dec 1 is a scheduled catalyst, but adding unhedged rToken risk is blocked by divergence rules and the closed NYSE, so no new targets.",
       "lastMarks": {
-        "SPOT:RSPYUSDT": 732.25,
-        "USDT-FUTURES:SPYUSDT": 732.935,
-        "SPOT:RNVDAUSDT": 151.29500000000002,
-        "USDT-FUTURES:NVDAUSDT": 151.495,
-        "SPOT:RQQQUSDT": 653.145,
-        "USDT-FUTURES:QQQUSDT": 654.035,
-        "SPOT:RMUUSDT": 662.44,
-        "USDT-FUTURES:MUUSDT": 663.615,
+        "SPOT:RSPYUSDT": 732.145,
+        "USDT-FUTURES:SPYUSDT": 733.245,
+        "SPOT:RNVDAUSDT": 151.60500000000002,
+        "USDT-FUTURES:NVDAUSDT": 151.89499999999998,
+        "SPOT:RQQQUSDT": 654.5350000000001,
+        "USDT-FUTURES:QQQUSDT": 655.715,
+        "SPOT:RMUUSDT": 662.26,
+        "USDT-FUTURES:MUUSDT": 664.035,
         "SPOT:RAVGOUSDT": 338.365,
         "USDT-FUTURES:AVGOUSDT": 338.41,
         "SPOT:RGOOGLUSDT": 283.515,
         "USDT-FUTURES:GOOGLUSDT": 283.935,
-        "USDT-FUTURES:BTCUSDT": 59632.850000000006,
-        "USDT-FUTURES:ETHUSDT": 1653.745,
+        "USDT-FUTURES:BTCUSDT": 59651.649999999994,
+        "USDT-FUTURES:ETHUSDT": 1654.005,
         "SPOT:RAMDUSDT": 407.475,
         "USDT-FUTURES:AMDUSDT": 407.80499999999995,
         "SPOT:RTSLAUSDT": 395.71500000000003,
@@ -564,7 +544,7 @@
         "SPOT:RTEMUSDT": 83.505,
         "USDT-FUTURES:TEMUSDT": 83.53999999999999,
         "SPOT:RMARAUSDT": 5.635,
-        "USDT-FUTURES:MARAUSDT": 5.6075,
+        "USDT-FUTURES:MARAUSDT": 5.6205,
         "SPOT:RAPLDUSDT": 25.71,
         "USDT-FUTURES:APLDUSDT": 25.705,
         "SPOT:RFUTUUSDT": 109.355,
@@ -623,12 +603,12 @@
         "SPOT:RWMTUSDT": 127.53999999999999,
         "SPOT:RTXNUSDT": 294.71000000000004,
         "SPOT:RCOSTUSDT": 1094.135,
-        "SPOT:RANTUSDT": 92.26,
-        "USDT-FUTURES:ANTUSDT": 92.265
+        "SPOT:RANTUSDT": 92.1,
+        "USDT-FUTURES:ANTUSDT": 92.255
       }
     }
   },
-  "lastTickTs": 1795959520341,
-  "lastNewsTs": 1795959520341,
+  "lastTickTs": 1795960488730,
+  "lastNewsTs": 1795960488730,
   "startedTs": 1789114888225
 }
