@@ -36,27 +36,27 @@
       "dayKey": "2026-12-01",
       "peakEquity": 10001.28094782386,
       "halted": true,
-      "lastDecisionTs": 1796157232429,
+      "lastDecisionTs": 1796158186741,
       "lastSummary": "retired by the operator: this brain is no longer asked, and its record stands as it closed",
       "lastMarks": {
-        "SPOT:RSPYUSDT": 739.385,
-        "USDT-FUTURES:SPYUSDT": 740.105,
-        "SPOT:RNVDAUSDT": 157.64499999999998,
-        "USDT-FUTURES:NVDAUSDT": 157.865,
+        "SPOT:RSPYUSDT": 740.225,
+        "USDT-FUTURES:SPYUSDT": 740.815,
+        "SPOT:RNVDAUSDT": 157.335,
+        "USDT-FUTURES:NVDAUSDT": 157.555,
         "SPOT:RVOOUSDT": 708.275,
         "USDT-FUTURES:VOOUSDT": 709.005,
-        "SPOT:RAAPLUSDT": 350.7,
-        "USDT-FUTURES:AAPLUSDT": 350.97,
-        "SPOT:RMUUSDT": 737.14,
-        "USDT-FUTURES:MUUSDT": 737.895,
-        "SPOT:RQQQUSDT": 670.42,
-        "USDT-FUTURES:QQQUSDT": 671.275,
-        "USDT-FUTURES:BTCUSDT": 60562.55,
-        "USDT-FUTURES:ETHUSDT": 1686.125,
+        "SPOT:RAAPLUSDT": 351.28,
+        "USDT-FUTURES:AAPLUSDT": 351.53,
+        "SPOT:RMUUSDT": 736.175,
+        "USDT-FUTURES:MUUSDT": 736.595,
+        "SPOT:RQQQUSDT": 670.965,
+        "USDT-FUTURES:QQQUSDT": 671.695,
+        "USDT-FUTURES:BTCUSDT": 60594.75,
+        "USDT-FUTURES:ETHUSDT": 1688.705,
         "SPOT:RMETAUSDT": 645,
         "USDT-FUTURES:METAUSDT": 646.3050000000001,
-        "SPOT:RTSLAUSDT": 422.375,
-        "USDT-FUTURES:TSLAUSDT": 422.87,
+        "SPOT:RTSLAUSDT": 424.74,
+        "USDT-FUTURES:TSLAUSDT": 425.095,
         "SPOT:RSNDKUSDT": 831.405,
         "USDT-FUTURES:SNDKUSDT": 833.385,
         "SPOT:RGOOGLUSDT": 283.515,
@@ -93,8 +93,8 @@
         "USDT-FUTURES:SNOWUSDT": 335.51,
         "SPOT:RTEMUSDT": 83.505,
         "USDT-FUTURES:TEMUSDT": 83.53999999999999,
-        "SPOT:RMARAUSDT": 6.225,
-        "USDT-FUTURES:MARAUSDT": 6.2395,
+        "SPOT:RMARAUSDT": 6.215,
+        "USDT-FUTURES:MARAUSDT": 6.2305,
         "SPOT:RAPLDUSDT": 25.71,
         "USDT-FUTURES:APLDUSDT": 25.705,
         "SPOT:RFUTUUSDT": 109.355,
@@ -153,8 +153,8 @@
         "SPOT:RWMTUSDT": 127.53999999999999,
         "SPOT:RTXNUSDT": 285.475,
         "SPOT:RCOSTUSDT": 1094.135,
-        "SPOT:RANTUSDT": 112.33,
-        "USDT-FUTURES:ANTUSDT": 112.27000000000001,
+        "SPOT:RANTUSDT": 111.795,
+        "USDT-FUTURES:ANTUSDT": 111.68,
         "USDT-FUTURES:GDXUSDT": 78.285,
         "USDT-FUTURES:PANWUSDT": 393.775,
         "USDT-FUTURES:ADIUSDT": 354.3,
@@ -166,7 +166,7 @@
     "rules": {
       "account": {
         "id": "rules",
-        "balanceUsdt": 8501.899215252684,
+        "balanceUsdt": 9042.782138307783,
         "positions": [
           [
             "USDT-FUTURES:MARAUSDT",
@@ -178,21 +178,10 @@
               "avgEntry": 6.079928601330094,
               "openedTs": 1793772272469
             }
-          ],
-          [
-            "SPOT:RMARAUSDT",
-            {
-              "category": "SPOT",
-              "symbol": "RMARAUSDT",
-              "side": "long",
-              "qty": 87.2295,
-              "avgEntry": 6.21975029417227,
-              "openedTs": 1796156256687
-            }
           ]
         ],
-        "realisedPnl": -955.5550764618005,
-        "feesPaid": 402.9332702651776
+        "realisedPnl": -957.217861692203,
+        "feesPaid": 403.4746946125801
       },
       "stops": [
         {
@@ -203,42 +192,33 @@
           "qty": 0.03999999999997428,
           "positionSide": "short",
           "createdTs": 1796134133484
-        },
-        {
-          "category": "SPOT",
-          "symbol": "RMARAUSDT",
-          "side": "sell",
-          "triggerPrice": 6.033157785347102,
-          "qty": 87.2295,
-          "positionSide": "long",
-          "createdTs": 1796157232429
         }
       ],
       "startOfDayEquity": 9054.650842636967,
       "dayKey": "2026-12-01",
       "peakEquity": 10000,
       "halted": false,
-      "lastDecisionTs": 1796157232429,
-      "lastSummary": "1 rTokens under their perpetual by more than 40 basis points, 0 hedges, 1 closes. The NYSE is open.",
+      "lastDecisionTs": 1796158186741,
+      "lastSummary": "0 rTokens under their perpetual by more than 40 basis points, 0 hedges, 2 closes. The NYSE is open.",
       "lastMarks": {
-        "SPOT:RSPYUSDT": 739.385,
-        "USDT-FUTURES:SPYUSDT": 740.105,
-        "SPOT:RNVDAUSDT": 157.64499999999998,
-        "USDT-FUTURES:NVDAUSDT": 157.865,
+        "SPOT:RSPYUSDT": 740.225,
+        "USDT-FUTURES:SPYUSDT": 740.815,
+        "SPOT:RNVDAUSDT": 157.335,
+        "USDT-FUTURES:NVDAUSDT": 157.555,
         "SPOT:RVOOUSDT": 708.275,
         "USDT-FUTURES:VOOUSDT": 709.005,
-        "SPOT:RAAPLUSDT": 350.7,
-        "USDT-FUTURES:AAPLUSDT": 350.97,
-        "SPOT:RMUUSDT": 737.14,
-        "USDT-FUTURES:MUUSDT": 737.895,
-        "SPOT:RQQQUSDT": 670.42,
-        "USDT-FUTURES:QQQUSDT": 671.275,
-        "USDT-FUTURES:BTCUSDT": 60562.55,
-        "USDT-FUTURES:ETHUSDT": 1686.125,
+        "SPOT:RAAPLUSDT": 351.28,
+        "USDT-FUTURES:AAPLUSDT": 351.53,
+        "SPOT:RMUUSDT": 736.175,
+        "USDT-FUTURES:MUUSDT": 736.595,
+        "SPOT:RQQQUSDT": 670.965,
+        "USDT-FUTURES:QQQUSDT": 671.695,
+        "USDT-FUTURES:BTCUSDT": 60594.75,
+        "USDT-FUTURES:ETHUSDT": 1688.705,
         "SPOT:RMETAUSDT": 645,
         "USDT-FUTURES:METAUSDT": 646.3050000000001,
-        "SPOT:RTSLAUSDT": 422.375,
-        "USDT-FUTURES:TSLAUSDT": 422.87,
+        "SPOT:RTSLAUSDT": 424.74,
+        "USDT-FUTURES:TSLAUSDT": 425.095,
         "SPOT:RSNDKUSDT": 831.405,
         "USDT-FUTURES:SNDKUSDT": 833.385,
         "SPOT:RGOOGLUSDT": 283.515,
@@ -275,8 +255,8 @@
         "USDT-FUTURES:SNOWUSDT": 335.51,
         "SPOT:RTEMUSDT": 83.505,
         "USDT-FUTURES:TEMUSDT": 83.53999999999999,
-        "SPOT:RMARAUSDT": 6.225,
-        "USDT-FUTURES:MARAUSDT": 6.2395,
+        "SPOT:RMARAUSDT": 6.215,
+        "USDT-FUTURES:MARAUSDT": 6.2305,
         "SPOT:RAPLDUSDT": 25.71,
         "USDT-FUTURES:APLDUSDT": 25.705,
         "SPOT:RFUTUUSDT": 109.355,
@@ -335,8 +315,8 @@
         "SPOT:RWMTUSDT": 127.53999999999999,
         "SPOT:RTXNUSDT": 285.475,
         "SPOT:RCOSTUSDT": 1094.135,
-        "SPOT:RANTUSDT": 112.33,
-        "USDT-FUTURES:ANTUSDT": 112.27000000000001,
+        "SPOT:RANTUSDT": 111.795,
+        "USDT-FUTURES:ANTUSDT": 111.68,
         "USDT-FUTURES:GDXUSDT": 78.285,
         "USDT-FUTURES:PANWUSDT": 393.775,
         "USDT-FUTURES:ADIUSDT": 354.3,
@@ -348,7 +328,7 @@
     "qwen": {
       "account": {
         "id": "qwen",
-        "balanceUsdt": 9060.485721814977,
+        "balanceUsdt": 8857.123585990583,
         "positions": [
           [
             "SPOT:RSPYUSDT",
@@ -406,17 +386,6 @@
             }
           ],
           [
-            "USDT-FUTURES:TSLAUSDT",
-            {
-              "category": "USDT-FUTURES",
-              "symbol": "TSLAUSDT",
-              "side": "short",
-              "qty": 0.34,
-              "avgEntry": 416.57161,
-              "openedTs": 1796134271203
-            }
-          ],
-          [
             "SPOT:RNVDAUSDT",
             {
               "category": "SPOT",
@@ -437,10 +406,21 @@
               "avgEntry": 157.33129500000004,
               "openedTs": 1796153463881
             }
+          ],
+          [
+            "SPOT:RMUUSDT",
+            {
+              "category": "SPOT",
+              "symbol": "RMUUSDT",
+              "side": "long",
+              "qty": 0.27168,
+              "avgEntry": 736.5280799999999,
+              "openedTs": 1796158188029
+            }
           ]
         ],
-        "realisedPnl": -465.2538985009703,
-        "feesPaid": 243.4546814343467
+        "realisedPnl": -468.51608555096465,
+        "feesPaid": 243.7415471843411
       },
       "stops": [
         {
@@ -489,15 +469,6 @@
           "createdTs": 1796134133484
         },
         {
-          "category": "USDT-FUTURES",
-          "symbol": "TSLAUSDT",
-          "side": "buy",
-          "triggerPrice": 424.9030422,
-          "qty": 0.34,
-          "positionSide": "short",
-          "createdTs": 1796134270475
-        },
-        {
           "category": "SPOT",
           "symbol": "RNVDAUSDT",
           "side": "sell",
@@ -514,37 +485,46 @@
           "qty": 0.95,
           "positionSide": "short",
           "createdTs": 1796153462812
+        },
+        {
+          "category": "SPOT",
+          "symbol": "RMUUSDT",
+          "side": "sell",
+          "triggerPrice": 714.4322375999999,
+          "qty": 0.27168,
+          "positionSide": "long",
+          "createdTs": 1796158186741
         }
       ],
       "startOfDayEquity": 9562.054952818784,
       "dayKey": "2026-12-01",
       "peakEquity": 10020.167628204545,
       "halted": false,
-      "lastDecisionTs": 1796157232429,
-      "lastSummary": "Session closes in 26 minutes. No new entries due to thin evidence and proximity to close; holding existing positions with minor target adjustments to reflect current state.",
+      "lastDecisionTs": 1796158186741,
+      "lastSummary": "Adding a small long RMUUSDT position to capture the 6.73% intraday momentum reported in the news, with a partial MUUSDT short hedge since divergence data is unavailable and the session closes in 10 minutes.",
       "lastMarks": {
-        "SPOT:RSPYUSDT": 739.385,
-        "USDT-FUTURES:SPYUSDT": 740.105,
-        "SPOT:RNVDAUSDT": 157.64499999999998,
-        "USDT-FUTURES:NVDAUSDT": 157.865,
-        "SPOT:RQQQUSDT": 670.42,
-        "USDT-FUTURES:QQQUSDT": 671.275,
-        "SPOT:RMUUSDT": 737.14,
-        "USDT-FUTURES:MUUSDT": 737.895,
+        "SPOT:RSPYUSDT": 740.225,
+        "USDT-FUTURES:SPYUSDT": 740.815,
+        "SPOT:RNVDAUSDT": 157.335,
+        "USDT-FUTURES:NVDAUSDT": 157.555,
+        "SPOT:RQQQUSDT": 670.965,
+        "USDT-FUTURES:QQQUSDT": 671.695,
+        "SPOT:RMUUSDT": 736.175,
+        "USDT-FUTURES:MUUSDT": 736.595,
         "SPOT:RAVGOUSDT": 338.365,
         "USDT-FUTURES:AVGOUSDT": 338.41,
         "SPOT:RGOOGLUSDT": 283.515,
         "USDT-FUTURES:GOOGLUSDT": 283.935,
-        "USDT-FUTURES:BTCUSDT": 60562.55,
-        "USDT-FUTURES:ETHUSDT": 1686.125,
+        "USDT-FUTURES:BTCUSDT": 60594.75,
+        "USDT-FUTURES:ETHUSDT": 1688.705,
         "SPOT:RAMDUSDT": 407.475,
         "USDT-FUTURES:AMDUSDT": 407.80499999999995,
-        "SPOT:RTSLAUSDT": 422.375,
-        "USDT-FUTURES:TSLAUSDT": 422.87,
+        "SPOT:RTSLAUSDT": 424.74,
+        "USDT-FUTURES:TSLAUSDT": 425.095,
         "SPOT:RSPCXUSDT": 130.81,
         "USDT-FUTURES:SPCXUSDT": 130.91,
-        "SPOT:RAAPLUSDT": 350.7,
-        "USDT-FUTURES:AAPLUSDT": 350.97,
+        "SPOT:RAAPLUSDT": 351.28,
+        "USDT-FUTURES:AAPLUSDT": 351.53,
         "SPOT:RBEUSDT": 267.9,
         "USDT-FUTURES:BEUSDT": 267.8,
         "SPOT:RVOOUSDT": 708.275,
@@ -575,8 +555,8 @@
         "USDT-FUTURES:SNOWUSDT": 335.51,
         "SPOT:RTEMUSDT": 83.505,
         "USDT-FUTURES:TEMUSDT": 83.53999999999999,
-        "SPOT:RMARAUSDT": 6.225,
-        "USDT-FUTURES:MARAUSDT": 6.2395,
+        "SPOT:RMARAUSDT": 6.215,
+        "USDT-FUTURES:MARAUSDT": 6.2305,
         "SPOT:RAPLDUSDT": 25.71,
         "USDT-FUTURES:APLDUSDT": 25.705,
         "SPOT:RFUTUUSDT": 109.355,
@@ -635,8 +615,8 @@
         "SPOT:RWMTUSDT": 127.53999999999999,
         "SPOT:RTXNUSDT": 285.475,
         "SPOT:RCOSTUSDT": 1094.135,
-        "SPOT:RANTUSDT": 112.33,
-        "USDT-FUTURES:ANTUSDT": 112.27000000000001,
+        "SPOT:RANTUSDT": 111.795,
+        "USDT-FUTURES:ANTUSDT": 111.68,
         "USDT-FUTURES:GDXUSDT": 78.285,
         "USDT-FUTURES:PANWUSDT": 393.775,
         "USDT-FUTURES:ADIUSDT": 354.3,
@@ -646,7 +626,7 @@
       }
     }
   },
-  "lastTickTs": 1796157232429,
-  "lastNewsTs": 1796157232429,
+  "lastTickTs": 1796158186741,
+  "lastNewsTs": 1796158186741,
   "startedTs": 1789114888225
 }
