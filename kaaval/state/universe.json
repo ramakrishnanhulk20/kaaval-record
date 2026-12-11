@@ -2,39 +2,6 @@
   "entries": [
     {
       "rToken": {
-        "symbol": "RSPYUSDT",
-        "category": "SPOT",
-        "baseCoin": "rSPY",
-        "quoteCoin": "USDT",
-        "isStock": true,
-        "minOrderUsdt": 10,
-        "minOrderQty": 0,
-        "pricePrecision": 2,
-        "quantityPrecision": 4,
-        "makerFeeRate": null,
-        "takerFeeRate": null,
-        "status": "online"
-      },
-      "perp": {
-        "symbol": "SPYUSDT",
-        "category": "USDT-FUTURES",
-        "baseCoin": "SPY",
-        "quoteCoin": "USDT",
-        "isStock": true,
-        "minOrderUsdt": 5,
-        "minOrderQty": 0.01,
-        "pricePrecision": 2,
-        "quantityPrecision": 2,
-        "makerFeeRate": 0.0002,
-        "takerFeeRate": 0.0006,
-        "status": "online"
-      },
-      "underlying": "SPY",
-      "roundTheClock": true,
-      "volume24hUsdt": 1752173307.5441
-    },
-    {
-      "rToken": {
         "symbol": "RQQQUSDT",
         "category": "SPOT",
         "baseCoin": "rQQQ",
@@ -64,7 +31,7 @@
       },
       "underlying": "QQQ",
       "roundTheClock": true,
-      "volume24hUsdt": 1640116761.7493
+      "volume24hUsdt": 3344265632.7459
     },
     {
       "rToken": {
@@ -97,7 +64,7 @@
       },
       "underlying": "MU",
       "roundTheClock": true,
-      "volume24hUsdt": 1552009392.5805
+      "volume24hUsdt": 3283171751.31348
     },
     {
       "rToken": {
@@ -130,13 +97,13 @@
       },
       "underlying": "NVDA",
       "roundTheClock": true,
-      "volume24hUsdt": 1322129790.7133
+      "volume24hUsdt": 2975950974.4051
     },
     {
       "rToken": {
-        "symbol": "RTSMUSDT",
+        "symbol": "RSPYUSDT",
         "category": "SPOT",
-        "baseCoin": "rTSM",
+        "baseCoin": "rSPY",
         "quoteCoin": "USDT",
         "isStock": true,
         "minOrderUsdt": 10,
@@ -148,9 +115,9 @@
         "status": "online"
       },
       "perp": {
-        "symbol": "TSMUSDT",
+        "symbol": "SPYUSDT",
         "category": "USDT-FUTURES",
-        "baseCoin": "TSM",
+        "baseCoin": "SPY",
         "quoteCoin": "USDT",
         "isStock": true,
         "minOrderUsdt": 5,
@@ -161,9 +128,9 @@
         "takerFeeRate": 0.0006,
         "status": "online"
       },
-      "underlying": "TSM",
+      "underlying": "SPY",
       "roundTheClock": true,
-      "volume24hUsdt": 688867178.6327
+      "volume24hUsdt": 2858340172.7321
     },
     {
       "rToken": {
@@ -196,7 +163,40 @@
       },
       "underlying": "AVGO",
       "roundTheClock": true,
-      "volume24hUsdt": 498199795.5387
+      "volume24hUsdt": 2167264638.4777
+    },
+    {
+      "rToken": {
+        "symbol": "RMETAUSDT",
+        "category": "SPOT",
+        "baseCoin": "rMETA",
+        "quoteCoin": "USDT",
+        "isStock": true,
+        "minOrderUsdt": 10,
+        "minOrderQty": 0,
+        "pricePrecision": 2,
+        "quantityPrecision": 4,
+        "makerFeeRate": null,
+        "takerFeeRate": null,
+        "status": "online"
+      },
+      "perp": {
+        "symbol": "METAUSDT",
+        "category": "USDT-FUTURES",
+        "baseCoin": "META",
+        "quoteCoin": "USDT",
+        "isStock": true,
+        "minOrderUsdt": 5,
+        "minOrderQty": 0.01,
+        "pricePrecision": 2,
+        "quantityPrecision": 2,
+        "makerFeeRate": 0.0002,
+        "takerFeeRate": 0.0006,
+        "status": "online"
+      },
+      "underlying": "META",
+      "roundTheClock": true,
+      "volume24hUsdt": 1269511896.1835
     },
     {
       "rToken": {
@@ -229,7 +229,7 @@
       },
       "underlying": "AAPL",
       "roundTheClock": true,
-      "volume24hUsdt": 497698858.4824
+      "volume24hUsdt": 646519069.7551
     },
     {
       "rToken": {
@@ -262,7 +262,7 @@
       },
       "underlying": "AMZN",
       "roundTheClock": true,
-      "volume24hUsdt": 326289161.8749
+      "volume24hUsdt": 565194339.8118
     },
     {
       "rToken": {
@@ -295,7 +295,7 @@
       },
       "underlying": "MARA",
       "roundTheClock": true,
-      "volume24hUsdt": 5181003.348
+      "volume24hUsdt": 11231032.2123
     }
   ],
   "hedges": [
@@ -342,7 +342,7 @@
       "status": "online"
     }
   ],
-  "builtTs": 1796919709045,
+  "builtTs": 1797007023969,
   "weekendChecked": {
     "start": 1796428800000,
     "end": 1796601600000
