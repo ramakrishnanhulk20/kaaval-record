@@ -2,9 +2,9 @@
   "entries": [
     {
       "rToken": {
-        "symbol": "RSPYUSDT",
+        "symbol": "RLNGUSDT",
         "category": "SPOT",
-        "baseCoin": "rSPY",
+        "baseCoin": "rLNG",
         "quoteCoin": "USDT",
         "isStock": true,
         "minOrderUsdt": 10,
@@ -16,9 +16,9 @@
         "status": "online"
       },
       "perp": {
-        "symbol": "SPYUSDT",
+        "symbol": "LNGUSDT",
         "category": "USDT-FUTURES",
-        "baseCoin": "SPY",
+        "baseCoin": "LNG",
         "quoteCoin": "USDT",
         "isStock": true,
         "minOrderUsdt": 5,
@@ -29,15 +29,15 @@
         "takerFeeRate": 0.0006,
         "status": "online"
       },
-      "underlying": "SPY",
+      "underlying": "LNG",
       "roundTheClock": true,
-      "volume24hUsdt": 15208897508.1955
+      "volume24hUsdt": 16062659896.7732
     },
     {
       "rToken": {
-        "symbol": "RQQQUSDT",
+        "symbol": "RBRKBUSDT",
         "category": "SPOT",
-        "baseCoin": "rQQQ",
+        "baseCoin": "rBRKB",
         "quoteCoin": "USDT",
         "isStock": true,
         "minOrderUsdt": 10,
@@ -49,9 +49,9 @@
         "status": "online"
       },
       "perp": {
-        "symbol": "QQQUSDT",
+        "symbol": "BRKBUSDT",
         "category": "USDT-FUTURES",
-        "baseCoin": "QQQ",
+        "baseCoin": "BRKB",
         "quoteCoin": "USDT",
         "isStock": true,
         "minOrderUsdt": 5,
@@ -62,29 +62,29 @@
         "takerFeeRate": 0.0006,
         "status": "online"
       },
-      "underlying": "QQQ",
+      "underlying": "BRKB",
       "roundTheClock": true,
-      "volume24hUsdt": 9746615070.1921
+      "volume24hUsdt": 12958390161.3508
     },
     {
       "rToken": {
-        "symbol": "RMUUSDT",
+        "symbol": "RWMTUSDT",
         "category": "SPOT",
-        "baseCoin": "rMU",
+        "baseCoin": "rWMT",
         "quoteCoin": "USDT",
         "isStock": true,
         "minOrderUsdt": 10,
         "minOrderQty": 0,
         "pricePrecision": 2,
-        "quantityPrecision": 5,
+        "quantityPrecision": 4,
         "makerFeeRate": null,
         "takerFeeRate": null,
         "status": "online"
       },
       "perp": {
-        "symbol": "MUUSDT",
+        "symbol": "WMTUSDT",
         "category": "USDT-FUTURES",
-        "baseCoin": "MU",
+        "baseCoin": "WMT",
         "quoteCoin": "USDT",
         "isStock": true,
         "minOrderUsdt": 5,
@@ -95,9 +95,108 @@
         "takerFeeRate": 0.0006,
         "status": "online"
       },
-      "underlying": "MU",
+      "underlying": "WMT",
       "roundTheClock": true,
-      "volume24hUsdt": 6888040616.65555
+      "volume24hUsdt": 12896540354.7038
+    },
+    {
+      "rToken": {
+        "symbol": "RCSCOUSDT",
+        "category": "SPOT",
+        "baseCoin": "rCSCO",
+        "quoteCoin": "USDT",
+        "isStock": true,
+        "minOrderUsdt": 10,
+        "minOrderQty": 0,
+        "pricePrecision": 2,
+        "quantityPrecision": 4,
+        "makerFeeRate": null,
+        "takerFeeRate": null,
+        "status": "online"
+      },
+      "perp": {
+        "symbol": "CSCOUSDT",
+        "category": "USDT-FUTURES",
+        "baseCoin": "CSCO",
+        "quoteCoin": "USDT",
+        "isStock": true,
+        "minOrderUsdt": 5,
+        "minOrderQty": 0.01,
+        "pricePrecision": 2,
+        "quantityPrecision": 2,
+        "makerFeeRate": 0.0002,
+        "takerFeeRate": 0.0006,
+        "status": "online"
+      },
+      "underlying": "CSCO",
+      "roundTheClock": true,
+      "volume24hUsdt": 9707407627.6971
+    },
+    {
+      "rToken": {
+        "symbol": "RTXNUSDT",
+        "category": "SPOT",
+        "baseCoin": "rTXN",
+        "quoteCoin": "USDT",
+        "isStock": true,
+        "minOrderUsdt": 10,
+        "minOrderQty": 0,
+        "pricePrecision": 2,
+        "quantityPrecision": 4,
+        "makerFeeRate": null,
+        "takerFeeRate": null,
+        "status": "online"
+      },
+      "perp": {
+        "symbol": "TXNUSDT",
+        "category": "USDT-FUTURES",
+        "baseCoin": "TXN",
+        "quoteCoin": "USDT",
+        "isStock": true,
+        "minOrderUsdt": 5,
+        "minOrderQty": 0.01,
+        "pricePrecision": 2,
+        "quantityPrecision": 2,
+        "makerFeeRate": 0.0002,
+        "takerFeeRate": 0.0006,
+        "status": "online"
+      },
+      "underlying": "TXN",
+      "roundTheClock": true,
+      "volume24hUsdt": 8118377237.0634
+    },
+    {
+      "rToken": {
+        "symbol": "RKMBUSDT",
+        "category": "SPOT",
+        "baseCoin": "rKMB",
+        "quoteCoin": "USDT",
+        "isStock": true,
+        "minOrderUsdt": 10,
+        "minOrderQty": 0,
+        "pricePrecision": 2,
+        "quantityPrecision": 4,
+        "makerFeeRate": null,
+        "takerFeeRate": null,
+        "status": "online"
+      },
+      "perp": {
+        "symbol": "KMBUSDT",
+        "category": "USDT-FUTURES",
+        "baseCoin": "KMB",
+        "quoteCoin": "USDT",
+        "isStock": false,
+        "minOrderUsdt": 5,
+        "minOrderQty": 0.01,
+        "pricePrecision": 2,
+        "quantityPrecision": 2,
+        "makerFeeRate": 0.0002,
+        "takerFeeRate": 0.0006,
+        "status": "online"
+      },
+      "underlying": "KMB",
+      "roundTheClock": true,
+      "volume24hUsdt": 7630643518.5472
     },
     {
       "rToken": {
@@ -130,7 +229,40 @@
       },
       "underlying": "NVDA",
       "roundTheClock": true,
-      "volume24hUsdt": 5854213796.9393
+      "volume24hUsdt": 241545.671
+    },
+    {
+      "rToken": {
+        "symbol": "RQQQUSDT",
+        "category": "SPOT",
+        "baseCoin": "rQQQ",
+        "quoteCoin": "USDT",
+        "isStock": true,
+        "minOrderUsdt": 10,
+        "minOrderQty": 0,
+        "pricePrecision": 2,
+        "quantityPrecision": 4,
+        "makerFeeRate": null,
+        "takerFeeRate": null,
+        "status": "online"
+      },
+      "perp": {
+        "symbol": "QQQUSDT",
+        "category": "USDT-FUTURES",
+        "baseCoin": "QQQ",
+        "quoteCoin": "USDT",
+        "isStock": true,
+        "minOrderUsdt": 5,
+        "minOrderQty": 0.01,
+        "pricePrecision": 2,
+        "quantityPrecision": 2,
+        "makerFeeRate": 0.0002,
+        "takerFeeRate": 0.0006,
+        "status": "online"
+      },
+      "underlying": "QQQ",
+      "roundTheClock": false,
+      "volume24hUsdt": 11349.4659
     },
     {
       "rToken": {
@@ -162,14 +294,14 @@
         "status": "online"
       },
       "underlying": "AAPL",
-      "roundTheClock": true,
-      "volume24hUsdt": 4552497917.7289
+      "roundTheClock": false,
+      "volume24hUsdt": 5591.6003
     },
     {
       "rToken": {
-        "symbol": "RANTUSDT",
+        "symbol": "RSPYUSDT",
         "category": "SPOT",
-        "baseCoin": "rANT",
+        "baseCoin": "rSPY",
         "quoteCoin": "USDT",
         "isStock": true,
         "minOrderUsdt": 10,
@@ -181,9 +313,9 @@
         "status": "online"
       },
       "perp": {
-        "symbol": "ANTUSDT",
+        "symbol": "SPYUSDT",
         "category": "USDT-FUTURES",
-        "baseCoin": "ANT",
+        "baseCoin": "SPY",
         "quoteCoin": "USDT",
         "isStock": true,
         "minOrderUsdt": 5,
@@ -194,9 +326,9 @@
         "takerFeeRate": 0.0006,
         "status": "online"
       },
-      "underlying": "ANT",
-      "roundTheClock": true,
-      "volume24hUsdt": 3198964435.8366
+      "underlying": "SPY",
+      "roundTheClock": false,
+      "volume24hUsdt": 13068.7303
     },
     {
       "rToken": {
@@ -228,8 +360,41 @@
         "status": "online"
       },
       "underlying": "AMZN",
-      "roundTheClock": true,
-      "volume24hUsdt": 2017244282.413
+      "roundTheClock": false,
+      "volume24hUsdt": 119.3043
+    },
+    {
+      "rToken": {
+        "symbol": "RMUUSDT",
+        "category": "SPOT",
+        "baseCoin": "rMU",
+        "quoteCoin": "USDT",
+        "isStock": true,
+        "minOrderUsdt": 10,
+        "minOrderQty": 0,
+        "pricePrecision": 2,
+        "quantityPrecision": 5,
+        "makerFeeRate": null,
+        "takerFeeRate": null,
+        "status": "online"
+      },
+      "perp": {
+        "symbol": "MUUSDT",
+        "category": "USDT-FUTURES",
+        "baseCoin": "MU",
+        "quoteCoin": "USDT",
+        "isStock": true,
+        "minOrderUsdt": 5,
+        "minOrderQty": 0.01,
+        "pricePrecision": 2,
+        "quantityPrecision": 2,
+        "makerFeeRate": 0.0002,
+        "takerFeeRate": 0.0006,
+        "status": "online"
+      },
+      "underlying": "MU",
+      "roundTheClock": false,
+      "volume24hUsdt": 92200.5774
     },
     {
       "rToken": {
@@ -261,8 +426,8 @@
         "status": "online"
       },
       "underlying": "MARA",
-      "roundTheClock": true,
-      "volume24hUsdt": 21286272.8651
+      "roundTheClock": false,
+      "volume24hUsdt": 3077.972
     }
   ],
   "hedges": [
@@ -309,7 +474,7 @@
       "status": "online"
     }
   ],
-  "builtTs": 1797614667566,
+  "builtTs": 1797701854947,
   "weekendChecked": {
     "start": 1797033600000,
     "end": 1797206400000
