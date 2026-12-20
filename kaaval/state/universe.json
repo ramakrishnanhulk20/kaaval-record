@@ -101,39 +101,6 @@
     },
     {
       "rToken": {
-        "symbol": "RCSCOUSDT",
-        "category": "SPOT",
-        "baseCoin": "rCSCO",
-        "quoteCoin": "USDT",
-        "isStock": true,
-        "minOrderUsdt": 10,
-        "minOrderQty": 0,
-        "pricePrecision": 2,
-        "quantityPrecision": 4,
-        "makerFeeRate": null,
-        "takerFeeRate": null,
-        "status": "online"
-      },
-      "perp": {
-        "symbol": "CSCOUSDT",
-        "category": "USDT-FUTURES",
-        "baseCoin": "CSCO",
-        "quoteCoin": "USDT",
-        "isStock": true,
-        "minOrderUsdt": 5,
-        "minOrderQty": 0.01,
-        "pricePrecision": 2,
-        "quantityPrecision": 2,
-        "makerFeeRate": 0.0002,
-        "takerFeeRate": 0.0006,
-        "status": "online"
-      },
-      "underlying": "CSCO",
-      "roundTheClock": true,
-      "volume24hUsdt": 9707407627.6971
-    },
-    {
-      "rToken": {
         "symbol": "RTXNUSDT",
         "category": "SPOT",
         "baseCoin": "rTXN",
@@ -200,6 +167,39 @@
     },
     {
       "rToken": {
+        "symbol": "RHLTUSDT",
+        "category": "SPOT",
+        "baseCoin": "rHLT",
+        "quoteCoin": "USDT",
+        "isStock": true,
+        "minOrderUsdt": 10,
+        "minOrderQty": 0,
+        "pricePrecision": 2,
+        "quantityPrecision": 4,
+        "makerFeeRate": null,
+        "takerFeeRate": null,
+        "status": "online"
+      },
+      "perp": {
+        "symbol": "HLTUSDT",
+        "category": "USDT-FUTURES",
+        "baseCoin": "HLT",
+        "quoteCoin": "USDT",
+        "isStock": true,
+        "minOrderUsdt": 5,
+        "minOrderQty": 0.01,
+        "pricePrecision": 2,
+        "quantityPrecision": 2,
+        "makerFeeRate": 0.0002,
+        "takerFeeRate": 0.0006,
+        "status": "online"
+      },
+      "underlying": "HLT",
+      "roundTheClock": true,
+      "volume24hUsdt": 7202353394.654
+    },
+    {
+      "rToken": {
         "symbol": "RNVDAUSDT",
         "category": "SPOT",
         "baseCoin": "rNVDA",
@@ -228,8 +228,8 @@
         "status": "online"
       },
       "underlying": "NVDA",
-      "roundTheClock": true,
-      "volume24hUsdt": 241545.671
+      "roundTheClock": false,
+      "volume24hUsdt": 10666.3939
     },
     {
       "rToken": {
@@ -262,7 +262,7 @@
       },
       "underlying": "QQQ",
       "roundTheClock": false,
-      "volume24hUsdt": 11349.4659
+      "volume24hUsdt": 4377.7598
     },
     {
       "rToken": {
@@ -295,7 +295,7 @@
       },
       "underlying": "AAPL",
       "roundTheClock": false,
-      "volume24hUsdt": 5591.6003
+      "volume24hUsdt": 295.8704
     },
     {
       "rToken": {
@@ -328,7 +328,7 @@
       },
       "underlying": "SPY",
       "roundTheClock": false,
-      "volume24hUsdt": 13068.7303
+      "volume24hUsdt": 6149.9013
     },
     {
       "rToken": {
@@ -361,7 +361,7 @@
       },
       "underlying": "AMZN",
       "roundTheClock": false,
-      "volume24hUsdt": 119.3043
+      "volume24hUsdt": 1809.9301
     },
     {
       "rToken": {
@@ -394,7 +394,7 @@
       },
       "underlying": "MU",
       "roundTheClock": false,
-      "volume24hUsdt": 92200.5774
+      "volume24hUsdt": 8318.25517
     },
     {
       "rToken": {
@@ -427,7 +427,7 @@
       },
       "underlying": "MARA",
       "roundTheClock": false,
-      "volume24hUsdt": 3077.972
+      "volume24hUsdt": 1021
     }
   ],
   "hedges": [
@@ -474,7 +474,7 @@
       "status": "online"
     }
   ],
-  "builtTs": 1797701854947,
+  "builtTs": 1797788584825,
   "weekendChecked": {
     "start": 1797033600000,
     "end": 1797206400000
