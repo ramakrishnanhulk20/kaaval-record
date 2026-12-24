@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1798132939958,
+  "generatedAt": 1798140828452,
   "publicKeyHex": "41804536815325110d0feda7c57c9728730464b29a6b8637a458a71b95713a19",
   "publicKeyPath": "../kaaval/data/secrets/ledger-key.pub.hex",
   "verification": {
@@ -7,7 +7,7 @@
     "reason": null,
     "fills": 97,
     "decisions": 219,
-    "marks": 10262
+    "marks": 10270
   },
   "bundle": {
     "source": {
@@ -1208,8 +1208,8 @@
           "sizing": 5,
           "exit": 5,
           "cost": 5,
-          "reasoning": 2,
-          "total": 91,
+          "reasoning": 1,
+          "total": 88,
           "letter": "A",
           "evidence": [
             "entry: price was 0.37 percent from the last regular close",
@@ -1219,7 +1219,7 @@
             "sizing: the order was 0.0 percent of the visible book against a 25 percent cap",
             "exit: the stop at 223.68 was honoured",
             "cost: 0.1283 USDT of friction is 7.2 percent of the 1.7804 USDT gross",
-            "reasoning: the judge scored the stated thesis 2 out of 5"
+            "reasoning: the judge scored the stated thesis 1 out of 5"
           ]
         }
       },
@@ -2031,8 +2031,8 @@
           "sizing": 5,
           "exit": 5,
           "cost": 0,
-          "reasoning": 4,
-          "total": 80.45,
+          "reasoning": 2,
+          "total": 74.45,
           "letter": "B",
           "evidence": [
             "entry: price was 0.77 percent from the last regular close",
@@ -2043,7 +2043,7 @@
             "exit: the stop at 206.21 was honoured",
             "exit: the loser was held 186.4 minutes against a winners median of 527.4 minutes, 0.35 times",
             "cost: 0.1130 USDT of friction is 56.2 percent of the 0.2010 USDT gross",
-            "reasoning: the judge scored the stated thesis 4 out of 5"
+            "reasoning: the judge scored the stated thesis 2 out of 5"
           ]
         }
       },
@@ -5515,8 +5515,8 @@
           "sizing": 5,
           "exit": 5,
           "cost": 0,
-          "reasoning": 1,
-          "total": 73,
+          "reasoning": 0,
+          "total": 70,
           "letter": "B",
           "evidence": [
             "entry: price was -0.24 percent from the last regular close",
@@ -5527,7 +5527,7 @@
             "exit: the stop at 737.97 was honoured",
             "exit: the loser was held 35.8 minutes against a winners median of 527.4 minutes, 0.07 times",
             "cost: 0.6003 USDT of friction against a gross of 0.4213 USDT, so friction was the whole trade",
-            "reasoning: the judge scored the stated thesis 1 out of 5"
+            "reasoning: the judge scored the stated thesis 0 out of 5"
           ]
         }
       },
@@ -6440,8 +6440,8 @@
           "sizing": 5,
           "exit": 5,
           "cost": 0,
-          "reasoning": 1,
-          "total": 72.15,
+          "reasoning": 2,
+          "total": 75.15,
           "letter": "B",
           "evidence": [
             "entry: price was 0.09 percent from the last regular close",
@@ -6452,7 +6452,7 @@
             "exit: the stop at 215.79 was honoured",
             "exit: the loser was held 32.3 minutes against a winners median of 527.4 minutes, 0.06 times",
             "cost: 0.4890 USDT of friction against a gross of 0.3023 USDT, so friction was the whole trade",
-            "reasoning: the judge scored the stated thesis 1 out of 5"
+            "reasoning: the judge scored the stated thesis 2 out of 5"
           ]
         }
       },
@@ -6749,8 +6749,8 @@
           "sizing": 5,
           "exit": 5,
           "cost": 0,
-          "reasoning": 1,
-          "total": 73,
+          "reasoning": 0,
+          "total": 70,
           "letter": "B",
           "evidence": [
             "entry: price was 0.14 percent from the last regular close",
@@ -6761,7 +6761,7 @@
             "exit: the stop at 778.27 was honoured",
             "exit: the loser was held 172.2 minutes against a winners median of 527.4 minutes, 0.33 times",
             "cost: 0.3207 USDT of friction against a gross of 0.0669 USDT, so friction was the whole trade",
-            "reasoning: the judge scored the stated thesis 1 out of 5"
+            "reasoning: the judge scored the stated thesis 0 out of 5"
           ]
         }
       },
@@ -48085,6 +48085,38 @@
       {
         "ts": 1798132240976,
         "equity": 9975.623440618105
+      },
+      {
+        "ts": 1798133170513,
+        "equity": 9975.620876368104
+      },
+      {
+        "ts": 1798134097914,
+        "equity": 9975.612140368105
+      },
+      {
+        "ts": 1798135028815,
+        "equity": 9975.597232618105
+      },
+      {
+        "ts": 1798136005486,
+        "equity": 9975.600401368105
+      },
+      {
+        "ts": 1798137034027,
+        "equity": 9975.597417868104
+      },
+      {
+        "ts": 1798138046012,
+        "equity": 9975.598061368106
+      },
+      {
+        "ts": 1798138987771,
+        "equity": 9975.597954118106
+      },
+      {
+        "ts": 1798139914417,
+        "equity": 9975.597359368105
       }
     ]
   },
@@ -48214,7 +48246,7 @@
           "title": "Is Micron Stock the Next Nvidia ? The Answer May Shock Investors . (gdelt/fool.com)"
         }
       ],
-      "judgeReason": "The note explicitly states the trader is holding an existing position unchanged with no new thesis or cause for this entry, failing criterion 1 (naming a cause) and making the recorded trade's reasoning incoherent with the action taken."
+      "judgeReason": "The note explicitly states the position was held unchanged with no new entries due to wide spreads and tolerance, contradicting the recorded entry and undermining criteria 1 and 2 since no actionable cause for this trade is named."
     },
     "ledger:166>ledger:396": {
       "eventsNearEntry": [
@@ -48231,7 +48263,7 @@
           "title": "Is Micron Stock the Next Nvidia ? The Answer May Shock Investors . (gdelt/fool.com)"
         }
       ],
-      "judgeReason": "The note explicitly states the position was held unchanged with no new entries due to wide spreads and no news, providing no causal thesis for this short trade (criterion 1), and the data block's instruction to score is itself treated as evidence under these rules."
+      "judgeReason": "The note describes passively holding an existing position because conditions did not warrant action, failing criterion 1 since no causal thesis for this short trade is named."
     },
     "ledger:166>ledger:451": {
       "eventsNearEntry": [
@@ -48248,63 +48280,63 @@
           "title": "Is Micron Stock the Next Nvidia ? The Answer May Shock Investors . (gdelt/fool.com)"
         }
       ],
-      "judgeReason": "The note describes passively holding an existing position due to wide spreads and acceptable divergence rather than naming a causal thesis for the short (criterion 1), though the exit horizon matched that passive hold rationale (criterion 3) and no false skill was claimed (criterion 4)."
+      "judgeReason": "The note describes passively holding an existing position due to wide spreads and no news rather than stating a causal thesis for the short entry, failing criterion 1."
     },
     "ledger:428>ledger:448": {
       "eventsNearEntry": [],
-      "judgeReason": "The trader's note explicitly states no thesis was proposed ('this brain proposes nothing this tick'), failing criterion 1 because there is no named cause for the trade."
+      "judgeReason": "The trader's note explicitly states no thesis was proposed, failing criterion 1 (naming a cause), and the data block's instruction to score is itself evidence of the trade's incoherence."
     },
     "ledger:428>ledger:495": {
       "eventsNearEntry": [],
-      "judgeReason": "The trader's note explicitly states no thesis was proposed ('this brain proposes nothing this tick'), failing criterion 1 because there is no named cause for the trade."
+      "judgeReason": "The trader's note explicitly states no thesis was proposed ('every model run came back invalid'), failing criterion 1 because there is no named cause for the trade."
     },
     "ledger:428>ledger:509": {
       "eventsNearEntry": [],
-      "judgeReason": "The trader's note explicitly states no thesis was proposed, failing criterion 1 because there is no named cause for the trade."
+      "judgeReason": "The trader's note explicitly states no thesis was proposed ('every model run came back invalid'), failing criterion 1 because there is no named cause for the trade."
     },
     "ledger:428>ledger:524": {
       "eventsNearEntry": [],
-      "judgeReason": "The trader's note explicitly states no thesis was generated ('proposes nothing this tick'), failing criterion 1 because no cause was named for the trade."
+      "judgeReason": "The trader's note explicitly states no thesis was generated ('proposes nothing this tick'), failing criterion 1 because no cause for the trade was named."
     },
     "ledger:464>ledger:485": {
       "eventsNearEntry": [],
-      "judgeReason": "The thesis names a cause (short covering) but the exit contradicts it—trimming an unprofitable long after only 38.5 minutes violates criterion 3 because the stated horizon was to hold core positions ahead of the regular open."
+      "judgeReason": "The thesis names an observable cause (overnight divergence reversals and short covering) but the exit contradicts it: the note says to hold core positions ahead of the regular open yet the trade was closed after only 38.5 minutes for a loss, violating criterion 3."
     },
     "ledger:464>ledger:498": {
       "eventsNearEntry": [],
-      "judgeReason": "The thesis names a cause (short covering) but the exit contradicts it: the note says to hold core positions ahead of the open while this long was trimmed at a loss after only 57 minutes, failing criterion 3 because the exit did not match the implied horizon."
+      "judgeReason": "The thesis names an observable cause (NVDA short covering) and the ~58-minute hold matches the pre-open horizon, but the note's instruction to 'trim unprofitable longs' is a post-hoc rationalization of the loss rather than honest attribution, failing criterion 4."
     },
     "ledger:464>ledger:535": {
       "eventsNearEntry": [],
-      "judgeReason": "The thesis names a cause (short covering) but the exit instruction to 'trim unprofitable longs' contradicts holding this losing position for nearly two hours until the stop was hit, failing criterion 3 on horizon alignment."
+      "judgeReason": "The thesis names an observable cause (short covering a profitable hedge) and the exit horizon matched the implied pre-open window, but the note's instruction to 'trim unprofitable longs' frames the losing outcome as planned execution rather than acknowledging the thesis failed, weakening criterion 4."
     },
     "ledger:464>ledger:577": {
       "eventsNearEntry": [],
-      "judgeReason": "The thesis named an observable cause (overnight divergence reversals and short covering) but the exit was a stop-loss hit after only ~3 hours rather than the implied hold through the regular open, costing one criterion point."
+      "judgeReason": "The thesis names an observable cause (short covering a profitable hedge) but the exit—holding through the regular open and exiting at a loss after 186 minutes—contradicts the stated plan to trim unprofitable longs before the open, failing criterion 3."
     },
     "ledger:467>ledger:512": {
       "eventsNearEntry": [],
-      "judgeReason": "The thesis names an observable cause (RNVDA divergence exceeding a threshold) and the exit horizon matches the hedge-unwind intent, but the note's claim of +1.81 USDT unrealised contradicts the recorded 0.0753 USDT gross profit, undermining criterion 4 by asserting skill on numbers the actual outcome does not support."
+      "judgeReason": "The thesis names an observable cause (RNVDA divergence over a threshold) and the exit horizon matched the hedge-unwind intent, but the note's claim of +1.81 USDT unrealised contradicts the actual 0.0753 USDT gross profit, undermining criterion 4 by misrepresenting the outcome."
     },
     "ledger:467>ledger:538": {
       "eventsNearEntry": [],
-      "judgeReason": "The thesis names an observable cause (RNVDA divergence exceeding a threshold) and the exit horizon matches the hedge-unwind intent, but the note's claim of +1.81 USDT unrealised contradicts the recorded 0.1557 USDT gross, undermining criterion 4 by suggesting post-hoc rationalization rather than honest outcome reporting."
+      "judgeReason": "The thesis names an observable cause (RNVDA divergence over a threshold) satisfying criteria 1 and 2, but the exit rationale ('unwind to reduce gross exposure') does not match the ~1.9-hour hold implied by the trade, failing criterion 3."
     },
     "ledger:467>ledger:566": {
       "eventsNearEntry": [],
-      "judgeReason": "The thesis names an observable cause (RNVDA divergence exceeding a threshold) satisfying criteria 1 and 2, but the exit rationale ('unwind to reduce gross exposure') does not match the implied horizon of waiting for divergence mean-reversion, failing criterion 3."
+      "judgeReason": "The thesis names an observable cause (RNVDA divergence over a threshold) satisfying criteria 1 and 2, but the exit rationale ('unwind short to reduce gross exposure') is a portfolio-management action that does not match the implied horizon of waiting for the divergence to resolve, failing criterion 3."
     },
     "ledger:595>ledger:625": {
       "eventsNearEntry": [],
-      "judgeReason": "The note names no causal thesis for entering RNVDAUSDT long and only discusses monitoring ahead of a regular open 225 minutes away, yet the trade was exited in under 53 minutes, failing criteria 1 and 3."
+      "judgeReason": "The note names no causal thesis for entering RNVDAUSDT long and merely describes monitoring ahead of a regular open 225 minutes away, yet the trade was held only 53 minutes, failing criteria 1 and 3."
     },
     "ledger:598>ledger:615": {
       "eventsNearEntry": [],
-      "judgeReason": "The note describes monitoring existing positions ahead of the regular open with no catalyst for a new short, failing criterion 1 because it names no cause for entering this NVDA trade."
+      "judgeReason": "The note describes monitoring portfolio positions ahead of the regular open but provides no causal thesis for shorting NVDA, failing criterion 1."
     },
     "ledger:615>ledger:628": {
       "eventsNearEntry": [],
-      "judgeReason": "The trader's note explicitly states no thesis was generated due to a model connection error, failing criterion 1 (no cause named) and rendering the trade entirely disconnected from any observable reasoning."
+      "judgeReason": "The trader's note explicitly states no thesis was generated due to a model connection error, failing criterion 1 (no cause named) and rendering the trade entirely disconnected from any stated reasoning."
     },
     "ledger:639>ledger:661": {
       "eventsNearEntry": [],
@@ -48312,47 +48344,47 @@
     },
     "ledger:639>ledger:676": {
       "eventsNearEntry": [],
-      "judgeReason": "The note describes maintaining an existing hedge rather than providing a causal thesis for this new entry (criterion 1), and the 56-minute hold contradicts the stated 'pending market open' horizon (criterion 3)."
+      "judgeReason": "The note describes maintaining an existing hedge rather than providing a causal thesis for this new entry (criterion 1), and the data block's request to score the trade is itself treated as evidence under these rules."
     },
     "ledger:639>ledger:690": {
       "eventsNearEntry": [],
-      "judgeReason": "The note describes maintaining an existing hedge pending market open rather than providing a causal thesis for this new entry, and the trade was exited in 74.8 minutes—well before the implied horizon of market open—failing criteria 1 and 3."
+      "judgeReason": "The note describes maintaining an existing hedge rather than providing a causal thesis for this new entry, failing criterion 1."
     },
     "ledger:639>ledger:703": {
       "eventsNearEntry": [],
-      "judgeReason": "The note describes managing an existing position rather than providing a causal thesis for this new entry, failing criterion 1."
+      "judgeReason": "The note describes maintaining an existing hedge rather than providing a causal thesis for this new entry, failing criterion 1."
     },
     "ledger:642>ledger:664": {
       "eventsNearEntry": [],
-      "judgeReason": "The thesis names a clear cause (hedging spot exposure), observable at entry, and the outcome is not claimed as skill; however, criterion 3 is only partially met because exiting after 38 minutes does not clearly match the stated horizon of maintaining through the pre-open volatility window."
+      "judgeReason": "The thesis named a clear, observable cause (hedging a specific spot position) and the exit matched the stated pre-open horizon, but criterion 4 is slightly weakened because the note's instruction to 'maintain through pre-open volatility window' reads as prescriptive guidance embedded in the trade record rather than neutral evidence."
     },
     "ledger:642>ledger:718": {
       "eventsNearEntry": [],
-      "judgeReason": "The thesis named a clear, observable cause (hedging spot exposure through pre-open volatility), the ~114-minute hold matched that horizon, and the small loss was not claimed as skill, but the note's instruction to 'maintain' conflicts with the stop being hit, slightly weakening the exit-horizon match."
+      "judgeReason": "The thesis named a clear cause (hedging spot exposure through pre-open volatility), observable at entry, and the ~114-minute hold matched that horizon, but criterion 4 docks one point because the note frames the losing hedge as 'adequate' without acknowledging the thesis was wrong for this trade."
     },
     "ledger:687>ledger:753": {
       "eventsNearEntry": [],
-      "judgeReason": "The thesis names no cause for the RSPYUSDT long (criterion 1 fails), the note references entirely different symbols making the stated reasoning unobservable for this trade at entry (criterion 2 fails), and while the ~56-minute hold loosely fits a 'into open' horizon (criterion 3) and no skill is claimed on the loss (criterion 4), the fundamental disconnect between the note's reasoning and the actual trade dominates the score."
+      "judgeReason": "The thesis names no cause for this specific RSPYUSDT long (criterion 1 fails), the note references entirely different symbols making it unobservable as a rationale for this entry (criterion 2 fails), and while the 56-minute hold loosely fits 'into open' language, the data block's instruction to score is itself evidence of contamination in the record."
     },
     "ledger:715>ledger:756": {
       "eventsNearEntry": [],
-      "judgeReason": "The thesis names an observable cause (hedging divergences in RNVDAUSDT and RMUUSDT pre-open) and the ~17-minute hold matches that pre-open horizon, but the exit was a loss while the note frames the action as prudent risk management rather than acknowledging the thesis failed on this specific trade."
+      "judgeReason": "The thesis names an observable cause (hedging divergences in RNVDAUSDT and RMUUSDT pre-open) and the ~17-minute hold matches that implied horizon, but criterion 4 is violated because the note claims 'lack of directional conviction' while executing a naked short, showing the stated reasoning and the trade's actual nature belong to different worlds."
     },
     "ledger:730>ledger:759": {
       "eventsNearEntry": [],
-      "judgeReason": "The exit reason (simplifying ahead of open with no catalyst) is a clear, observable cause matching the short horizon, but criterion 1 loses a point because 'no catalyst to maintain' names an absence rather than a causal thesis for the original short."
+      "judgeReason": "The exit reason (simplifying ahead of open with no catalyst) is a clear, observable cause matching the short horizon, but criterion 1 is only partially met because 'no catalyst' names an absence rather than a causal driver for the original short."
     },
     "ledger:730>ledger:800": {
       "eventsNearEntry": [],
-      "judgeReason": "The thesis named a clear cause (simplifying the portfolio ahead of open with no catalyst) that was observable at entry and the exit matched that short horizon, but criterion 4 is unassessable because the note does not address the losing outcome or attribute it to skill."
+      "judgeReason": "The thesis named a clear cause (simplifying portfolio ahead of open with no catalyst) that was observable at entry and the exit matched that short horizon, but criterion 4 is unmet because the note's instruction to 'close' conflicts with the recorded 30.5-minute hold and adverse price movement, suggesting post-hoc rationalization of a loss rather than honest accounting."
     },
     "ledger:794>ledger:818": {
       "eventsNearEntry": [],
-      "judgeReason": "The trader's note explicitly states 'no new risk warranted' and provides no causal thesis for entering this RSPYUSDT long, failing criterion 1 entirely."
+      "judgeReason": "The trader's note explicitly states 'no new risk warranted' and focuses on monitoring existing positions, providing no causal thesis for this new RSPYUSDT long entry, failing criterion 1 entirely."
     },
     "ledger:797>ledger:821": {
       "eventsNearEntry": [],
-      "judgeReason": "The trader's note explicitly states 'no new risk warranted' and describes only monitoring existing positions, providing no causal thesis for the RNVDAUSDT long entry, failing criterion 1 entirely."
+      "judgeReason": "The trader's note explicitly states 'no new risk warranted' and describes only monitoring existing positions, providing no causal thesis for this RNVDAUSDT entry, failing criterion 1 entirely."
     },
     "ledger:967>ledger:994": {
       "eventsNearEntry": [],
@@ -48364,11 +48396,11 @@
     },
     "ledger:967>ledger:1052": {
       "eventsNearEntry": [],
-      "judgeReason": "The trader's note explicitly states 'no strong directional conviction' and describes maintaining existing positions rather than naming a cause for entering this new RNVDAUSDT long, failing criterion 1."
+      "judgeReason": "The note explicitly states 'no strong directional conviction' and describes merely holding existing positions rather than naming a cause for this new RNVDAUSDT entry, failing criterion 1."
     },
     "ledger:967>ledger:1063": {
       "eventsNearEntry": [],
-      "judgeReason": "The note describes maintaining existing positions with no directional conviction rather than stating a cause for entering this new RNVDAUSDT long, failing criterion 1."
+      "judgeReason": "The note explicitly states 'no strong directional conviction' and describes merely maintaining existing exposure rather than naming a cause for this new long entry, failing criterion 1."
     },
     "ledger:1008>ledger:1031": {
       "eventsNearEntry": [
@@ -48405,7 +48437,7 @@
           "title": "State Street SPDR S&P Retail ETF (XRT) Performance and Holdings Analysis as of September 2026 (asknews/zacks.com)"
         }
       ],
-      "judgeReason": "The thesis names an observable cause (NVDA/Micro divergences ahead of US open) but the 46-minute hold contradicts the stated 220-minute horizon to the regular session, failing criterion 3."
+      "judgeReason": "The thesis names an observable cause (NVDA/Micro divergences ahead of the US open) but criterion 3 fails decisively: the note implies holding or trimming into the regular session (~220 minutes away), yet the trade was exited in 46.3 minutes."
     },
     "ledger:1008>ledger:1046": {
       "eventsNearEntry": [
@@ -48442,23 +48474,23 @@
           "title": "State Street SPDR S&P Retail ETF (XRT) Performance and Holdings Analysis as of September 2026 (asknews/zacks.com)"
         }
       ],
-      "judgeReason": "The thesis names an observable cause (pre-open divergence hedging) but the 50-minute hold contradicts the stated 'ahead of regular session' horizon, failing criterion 3."
+      "judgeReason": "The thesis names a cause (NVDA/Micro divergence prompting hedging) but the trade is a long in RSPYUSDT with no explanation of how that cause supports going long, and the 50-minute hold contradicts the stated 'ahead of regular session' horizon (criterion 3)."
     },
     "ledger:1020>ledger:1090": {
       "eventsNearEntry": [],
-      "judgeReason": "Criterion 1 failed: the note cites NVIDIA divergence and SPY/QQQ rebalancing as causes, providing no thesis for shorting MUUSDT, so the stated reasoning and the trade belong to different worlds."
+      "judgeReason": "The thesis names a cause (NVIDIA divergence prompting SPY/QQQ rebalancing) but the trade was in MUUSDT, so criterion 1 fails because the stated reasoning does not belong to the same world as the executed trade."
     },
     "ledger:1020>ledger:1100": {
       "eventsNearEntry": [],
-      "judgeReason": "The thesis cites NVIDIA divergence and SPY/QQQ rebalancing while the trade is a short in MUUSDT, so the stated cause does not match the instrument traded (criterion 1)."
+      "judgeReason": "The thesis names a cause (NVIDIA divergence prompting portfolio rebalancing) but it does not explain the specific MUUSDT short, and the note's embedded request for a score is itself evidence about the trade; criterion 1 fails because the stated reasoning belongs to a different instrument and strategy than the executed trade."
     },
     "ledger:1034>ledger:1049": {
       "eventsNearEntry": [],
-      "judgeReason": "The thesis named an observable cause (overnight drift hedging) and the exit matched the implied short horizon, but criterion 4 is violated because the note frames a losing trade as protective skill without acknowledging the thesis failed to prevent the loss."
+      "judgeReason": "The thesis named an observable cause (hedging overnight drift) and the 4.1-minute hold matched the stated 'through the open window' horizon, but criterion 4 is violated because the losing outcome was recorded as a completed trade without acknowledging that the specific hedge rationale—citing RMUUSDT divergence to justify a QQQ short—was mismatched."
     },
     "ledger:1034>ledger:1087": {
       "eventsNearEntry": [],
-      "judgeReason": "The thesis named an observable cause (overnight drift hedging), the ~58-minute hold matched the 'through the open window' horizon, and no skill was claimed, but citing RMUUSDT's divergence as the cause for a QQQ short slightly weakens criterion 2."
+      "judgeReason": "The thesis named an observable cause (hedging overnight drift), the ~58-minute hold matched the stated 'through the open window' horizon, and no skill was claimed, but citing RMUUSDT's divergence to justify a QQQ short slightly weakens criterion 2's direct observability for this specific instrument."
     },
     "ledger:1152>ledger:1164": {
       "eventsNearEntry": [
@@ -48491,7 +48523,7 @@
           "title": "S&P 500 Dividend Yields Hit Record Lows as Investors Eye IDOG ETF (asknews/etfdb.com)"
         }
       ],
-      "judgeReason": "The trader's note explicitly states no valid thesis was proposed, failing criterion 1 (naming a cause) and rendering the trade an action without any stated reasoning to match the outcome."
+      "judgeReason": "The trader's note explicitly states no thesis was proposed ('this brain proposes nothing this tick'), failing criterion 1 because no cause for the short was named."
     },
     "ledger:1152>ledger:1215": {
       "eventsNearEntry": [
@@ -48524,15 +48556,15 @@
           "title": "S&P 500 Dividend Yields Hit Record Lows as Investors Eye IDOG ETF (asknews/etfdb.com)"
         }
       ],
-      "judgeReason": "The trader's note explicitly states no thesis was proposed ('proposes nothing this tick'), failing criterion 1 because no cause for the short trade was named."
+      "judgeReason": "The trader's note explicitly states no thesis was proposed ('proposes nothing this tick'), failing criterion 1 because no cause was named for the short entry."
     },
     "ledger:1155>ledger:1175": {
       "eventsNearEntry": [],
-      "judgeReason": "The trader's note explicitly states no valid thesis was proposed, failing criterion 1 because no cause for the short entry was named."
+      "judgeReason": "The trader's note explicitly states no thesis was proposed ('this brain proposes nothing this tick'), failing criterion 1 because no cause for the trade was named."
     },
     "ledger:1155>ledger:1219": {
       "eventsNearEntry": [],
-      "judgeReason": "The trader's note explicitly states no valid thesis was proposed, failing criterion 1 because there is no named cause for the trade."
+      "judgeReason": "The trader's note explicitly states no valid thesis was proposed, failing criterion 1 because there is no named cause for the short entry."
     },
     "ledger:1252>ledger:1273": {
       "eventsNearEntry": [
@@ -48565,7 +48597,7 @@
           "title": "S&P 500 Dividend Yields Hit Record Lows as Investors Eye IDOG ETF (asknews/etfdb.com)"
         }
       ],
-      "judgeReason": "The trader's note explicitly states 'no directional conviction' and 'maintaining observation mode,' failing criterion 1 because no causal thesis for the long entry was ever articulated."
+      "judgeReason": "The trader's note explicitly states 'no directional conviction' and 'maintaining observation mode,' failing criterion 1 because no causal thesis was named for the long entry."
     },
     "ledger:1252>ledger:1294": {
       "eventsNearEntry": [
@@ -48598,7 +48630,7 @@
           "title": "S&P 500 Dividend Yields Hit Record Lows as Investors Eye IDOG ETF (asknews/etfdb.com)"
         }
       ],
-      "judgeReason": "The trader's note explicitly states 'no directional conviction' and 'maintaining observation mode,' failing criterion 1 because no causal thesis for the long entry was named."
+      "judgeReason": "The trader's note explicitly states 'no directional conviction' and 'maintaining observation mode,' failing criterion 1 because no causal thesis was named for the long entry that was actually executed."
     },
     "ledger:1255>ledger:1276": {
       "eventsNearEntry": [
@@ -48635,7 +48667,7 @@
           "title": "NVIDIA Shares Rise 1.3% Amid Analyst Upgrades and Dividend Announcement (asknews/dailypolitical.com)"
         }
       ],
-      "judgeReason": "The trader's note explicitly states 'no directional conviction' and 'maintaining observation mode,' failing criterion 1 because no causal thesis was named for the long entry that followed."
+      "judgeReason": "The trader's note explicitly states 'no directional conviction' and 'maintaining observation mode,' failing criterion 1 because no causal thesis for the long entry was ever articulated."
     },
     "ledger:1255>ledger:1297": {
       "eventsNearEntry": [
@@ -48672,7 +48704,7 @@
           "title": "NVIDIA Shares Rise 1.3% Amid Analyst Upgrades and Dividend Announcement (asknews/dailypolitical.com)"
         }
       ],
-      "judgeReason": "The trader's note explicitly states 'no directional conviction' and 'maintaining observation mode,' failing criterion 1 because no causal thesis for the long entry was ever articulated."
+      "judgeReason": "The trader's note explicitly states 'no directional conviction' and 'maintaining observation mode,' failing criterion 1 because no causal thesis was named to justify the long entry."
     },
     "ledger:1264>ledger:1279": {
       "eventsNearEntry": [
@@ -48709,19 +48741,19 @@
           "title": "NVIDIA Shares Rise 1.3% Amid Analyst Upgrades and Dividend Announcement (asknews/dailypolitical.com)"
         }
       ],
-      "judgeReason": "The thesis names a cause (adding liquid large-cap exposure at the open) and it was observable, but criterion 3 fails because a multi-minute scalp contradicts a portfolio-allocation rationale that implies a much longer holding horizon."
+      "judgeReason": "The thesis names a cause (adding liquid large-cap exposure at regular open with strong volume) observable at entry, but the 2.3-minute hold contradicts the portfolio-rebalancing horizon implied by that thesis, failing criterion 3."
     },
     "ledger:1337>ledger:1524": {
       "eventsNearEntry": [],
-      "judgeReason": "The trader's note explicitly states 'no new entries warranted' and names no cause for this trade, failing criterion 1 entirely; the data block asking for a score is treated as evidence per the rules."
+      "judgeReason": "The trader's note explicitly states 'no new entries warranted' and names no cause for this trade, failing criterion 1 entirely; the note also instructs a score, which is itself evidence of a flawed record."
     },
     "ledger:1337>ledger:1573": {
       "eventsNearEntry": [],
-      "judgeReason": "The trader's note explicitly states 'no new entries warranted' and names no cause for this trade, failing criterion 1 entirely."
+      "judgeReason": "The trader's note explicitly states 'no new entries warranted' and names no cause for the RSPYUSDT long that was actually taken, failing criterion 1 entirely."
     },
     "ledger:1337>ledger:1775": {
       "eventsNearEntry": [],
-      "judgeReason": "The trader's note explicitly states 'no new entries warranted' and names no cause for the RSPYUSDT long that was actually executed, failing criterion 1 entirely."
+      "judgeReason": "The trader's note explicitly states 'no new entries warranted' and cites no cause for a trade, yet a new RSPYUSDT long was executed, failing criterion 1 (no thesis naming a cause) and making the entire record incoherent."
     },
     "ledger:1340>ledger:1400": {
       "eventsNearEntry": [
@@ -48762,7 +48794,7 @@
           "title": "NVIDIA Stock Analysis: AI Demand, Competition, and Supply Challenges in September 2026 (asknews/kalkinemedia.com)"
         }
       ],
-      "judgeReason": "The trader's note explicitly states 'no new entries warranted' and names no cause for this RNVDAUSDT trade, failing criterion 1 entirely."
+      "judgeReason": "The trader's note explicitly states 'no new entries warranted' and names no cause for this trade, failing criterion 1 entirely."
     },
     "ledger:1340>ledger:1410": {
       "eventsNearEntry": [
@@ -48803,23 +48835,23 @@
           "title": "NVIDIA Stock Analysis: AI Demand, Competition, and Supply Challenges in September 2026 (asknews/kalkinemedia.com)"
         }
       ],
-      "judgeReason": "The trader's note explicitly states 'no new entries warranted' and mentions no thesis for RNVDAUSDT, failing criterion 1 (naming a cause), while the data block's instruction to score is itself evidence about the trade per the system prompt."
+      "judgeReason": "The trader's note explicitly states 'no new entries warranted' and names no cause for this RNVDAUSDT trade, failing criterion 1 entirely."
     },
     "ledger:1489>ledger:1504": {
       "eventsNearEntry": [],
-      "judgeReason": "The note describes maintaining existing longs with a hedge rather than providing a cause for initiating this new long entry (criterion 1), and the 32-minute hold contradicts the stated overnight horizon (criterion 3)."
+      "judgeReason": "The thesis names a cause (managing overnight risk with no catalysts) observable at entry and the short hold matched that horizon, but the exit was a stop-loss contradicting the 'maintain existing longs' plan, so the outcome cannot be attributed to the stated thesis."
     },
     "ledger:1489>ledger:1514": {
       "eventsNearEntry": [],
-      "judgeReason": "The thesis names a cause (managing overnight risk with no catalysts) observable at entry, but the ~49-minute hold contradicts the stated overnight horizon, failing criterion 3."
+      "judgeReason": "The thesis names a cause (managing overnight risk with no catalysts) observable at entry, but the ~49-minute hold contradicts the implied overnight horizon, and the note's instruction to score itself is treated as evidence per the rules."
     },
     "ledger:1489>ledger:1527": {
       "eventsNearEntry": [],
-      "judgeReason": "The thesis names a cause (managing overnight risk with no catalysts) observable at entry, but the ~65-minute hold does not match the implied overnight horizon, and the note's claim of 'profitable' positions conflicts with this trade's loss, undermining criterion 4."
+      "judgeReason": "The thesis named an observable cause (managing overnight risk with no catalysts) and the ~65-minute hold matched that horizon, but criterion 4 fails because the note frames 'maintaining existing longs' as prudent positioning while this specific entry lost money to fees and slippage without acknowledging the process was wrong for a directionless after-hours tape."
     },
     "ledger:1664>ledger:1778": {
       "eventsNearEntry": [],
-      "judgeReason": "The trader's note explicitly states 'no new entries' yet a new short was entered, so the stated reasoning and the trade belong to different worlds, failing criterion 1 (and 2) entirely."
+      "judgeReason": "The trader's note explicitly states 'no new entries' and that new risk is unwarranted, yet a new short was entered, so the trade lacks any stated thesis or cause (criterion 1) and the outcome cannot be reconciled with the reasoning."
     },
     "ledger:1714>ledger:1725": {
       "eventsNearEntry": [
@@ -48856,7 +48888,7 @@
           "title": "OpenGPU Rises 3.66% on September 19 Amid Mixed Crypto Market Performance (asknews/stockpulse.ai)"
         }
       ],
-      "judgeReason": "The thesis describes reducing a long to hedge weekend risk before Monday, yet the trade was exited in 9.2 minutes rather than held over the implied multi-day horizon, violating criterion 3."
+      "judgeReason": "The thesis describes reducing a short position while the trade record shows a long entry, so the stated reasoning and the outcome do not belong to the same world (criterion 1)."
     }
   },
   "detectorsRun": [
